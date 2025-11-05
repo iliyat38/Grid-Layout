@@ -1,0 +1,48 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: floralwhite;
+    display: grid;
+    grid-template-columns: .3fr 1fr;
+    grid-template-areas:
+        'nav nav'
+        'header header'
+        'aside main'
+        'footer footer';
+        grid-template-rows: 80px .5fr 1fr 70px;
+}
+
+nav,
+header,
+footer,
+main,
+aside {
+    border: 1px solid red;
+    padding: 20px;
+}
+
+nav {
+    grid-area: nav;
+    grid-auto-rows: 8px;
+}
+
+header {
+    grid-area: header;
+}
+
+main {
+    grid-area: main;
+}
+
+aside {
+    grid-area: aside;
+}
+
+footer {
+    grid-area: footer;
+}
